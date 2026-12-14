@@ -1,0 +1,9 @@
+[project]
+name = "duckdb-2-variant-type-eg"
+version = "0.1.0"
+description = "Examples exploring DuckDB 2's VARIANT data type, runtime type inspection, and automatic shredding"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "duckdb>=2.0.1",
+]
