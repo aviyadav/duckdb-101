@@ -1,0 +1,15 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated DuckDB database files
+*.duckdb
+*.duckdb.wal
+
+# Generated Parquet exports
+flow_bench_auto.parquet
+flow_bench_explicit.parquet
+
+# uv lock
+uv.lock
